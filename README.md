@@ -2,6 +2,8 @@
 
 An interactive study site for a **Signals and Systems** course, with explanations in Egyptian Arabic, plus the course's Python coding project (Q1–Q7).
 
+**Live site:** https://university-projectz.github.io/signals-and-systems-visual/web/
+
 <p align="center">
   <img src="docs/demo.gif" alt="Demo: each lesson animates step by step, with a caption explaining every step" width="100%">
 </p>
@@ -55,12 +57,12 @@ then open <http://localhost:8000>.
 1. In the repository, go to **Settings → Pages**.
 2. Under **Source**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
 3. After a minute the site is live at
-   `https://<username>.github.io/<repository>/web/`
+   https://university-projectz.github.io/signals-and-systems-visual/web/
 
 ## Python project (Q1–Q7)
 
 ```
-Signals_Project/
+signals-and-systems-visual/
 ├── assignment.py        ← single submission file (as the PDF requires): all functions and tests
 ├── src/                 ← the same code split into one module per question
 │   ├── q1_convolution.py      conv_full, cross_corr_valid
@@ -70,6 +72,7 @@ Signals_Project/
 │   ├── q5_q6_laplacian.py     laplacian_filter, output_size, L4, L8
 │   └── q7_conv2d_relu.py      conv2d_relu, conv2d_params
 ├── notebooks/           ← one notebook per question: explanation, results and plots
+│   └── helpers.py             tables, code listings and plots used by the notebooks
 ├── tests/test_all.py    ← checks every test value given in the PDF
 ├── tools/build.py       ← generates assignment.py and the notebooks from src/
 ├── web/                 ← the study site
@@ -79,7 +82,8 @@ Signals_Project/
 │   ├── stories.js       ← step-by-step explanations and what the drawing does at each step
 │   ├── scenes.js        ← the animated drawings
 │   └── app.js           ← navigation, interactive labs, mock exam
-└── docs/                ← demo GIF and screenshots used in this README
+├── docs/                ← demo GIF and screenshots used in this README
+└── LICENSE              ← Apache-2.0
 ```
 
 ### Running it
