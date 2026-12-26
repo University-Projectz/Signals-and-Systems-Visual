@@ -1,0 +1,8 @@
+# Language bar on GitHub:
+# the site's JavaScript has long lines, so GitHub mistakes it for minified code; count it.
+web/*.js linguist-generated=false linguist-detectable=true
+# HTML and CSS are left out of the bar by default; count them too.
+*.html linguist-detectable=true
+*.css linguist-detectable=true
+# Count the Jupyter notebooks too.
+*.ipynb linguist-detectable=true
