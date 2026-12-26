@@ -106,3 +106,5 @@ This project was made for the **Signals and Systems** course, taught by **Dr. Ma
 - [Jana Hany](https://github.com/jana-h-any)
 - [Mina Wagih](https://github.com/MinaWagihz)
 - [Amr Alaa](https://github.com/Amor296)
+- Ranim Gamal
+- Haneen Ahmed
